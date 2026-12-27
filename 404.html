@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blame Your Friends</title>
+<link rel="canonical" href="https://blame-your-friends.github.io/">
+<script>
+// Pfad, Party-Code (?party=…) und Anker mitnehmen, damit alte Einladungen weiter funktionieren
+const rest = location.pathname.replace(/^\/[^/]+\/?/, '');
+location.replace('https://blame-your-friends.github.io/' + rest + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://blame-your-friends.github.io/"></noscript>
+</head>
+<body style="background:#140f26;color:#fff;font-family:sans-serif;text-align:center;padding-top:20vh">
+<p>Das Spiel ist umgezogen: <a style="color:#7cc8ff" href="https://blame-your-friends.github.io/">blame-your-friends.github.io</a></p>
+</body>
+</html>
